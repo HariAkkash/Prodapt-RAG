@@ -100,4 +100,4 @@ agentic_rag/
 
 ## Disclosure
 
-AI coding assistants (Claude) were used during development. All design decisions, tool schemas, and the agent loop logic were written and are fully understood by the author.
+I did use Claude for assistance.
